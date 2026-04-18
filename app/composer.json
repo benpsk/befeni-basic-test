@@ -2,7 +2,7 @@
     "name": "ben/befeni-test",
     "description": "Befeni Test",
     "require-dev": {
-        "phpunit/phpunit": "^10.5"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
